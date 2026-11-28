@@ -9,7 +9,7 @@
 [![npm 最近 30 天下载量](https://img.shields.io/npm/dm/aqr-mcp?label=npm%20downloads&labelColor=18353a&color=086d69)](https://www.npmjs.com/package/aqr-mcp)
 [![Windows EXE 累计下载量](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjoinwell52-AI%2FAQR-D%2Fmain%2Fassets%2Fwindows-exe-downloads.json)](https://github.com/joinwell52-AI/AQR-D/releases)
 
-[中文](#中文) · [English](#english) · [中文配音演示](https://joinwell52-ai.github.io/AQR-D/) · [English demo](https://joinwell52-ai.github.io/AQR-D/en/) · [使用反馈 / Feedback](https://joinwell52-ai.github.io/AQR-D/#feedback)
+[中文](#中文) · [English](#english) · [哪里可以找到 AQR](#哪里可以找到-aqr) · [Where to find AQR](#where-to-find-aqr) · [中文配音演示](https://joinwell52-ai.github.io/AQR-D/) · [English demo](https://joinwell52-ai.github.io/AQR-D/en/) · [使用反馈 / Feedback](https://joinwell52-ai.github.io/AQR-D/#feedback)
 
 ![AQR 产品示意图 / Android apps on Windows over USB, no emulator](assets/aqr-windows-usb-banner.png)
 
@@ -25,6 +25,15 @@ AQR 当前版本的 Windows 安装版（EXE）和本机 MCP 版均可免费下�
 | 本机 MCP 版 | [GitHub 安装包 0.2.6](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.6/aqr-mcp-0.2.6.tgz) · [npm](https://www.npmjs.com/package/aqr-mcp) | 安装后接到支持本机 stdio MCP 的客户端，在聊天里操作。 |
 
 当前为 **Windows x64 0.2.6 预览版**。默认安装到 `%LOCALAPPDATA%\Programs\AQR\0.2.6`。安装目录的 `README.md` 是双语桌面使用指南。要卸载，请在 Windows「设置 → 应用」或「控制面板 → 程序和功能」中找到「自动扫码助手 (AQR)」。可在发布页核对未签名安装包的 SHA-256。[安装器发布页](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.6)
+
+### 哪里可以找到 AQR
+
+- **Windows 桌面版** — 在 [AQR-D 发布页](https://github.com/joinwell52-AI/AQR-D/releases) 下载 `AQR-Setup-x64.exe`。
+- **本机 MCP** — 从 [npm · aqr-mcp](https://www.npmjs.com/package/aqr-mcp) 安装，或查看 [官方 MCP Registry 登记](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joinwell52-AI%2Faqr/versions/latest)。
+- **中文 MCP 目录** — [AgentHub](https://myagenthub.cn/p/io.github.joinwell52-AI/aqr) · [金大哥](https://www.jindage.com/mcp/auto-qr-assistant-aqr)。
+- **其他 MCP 目录** — [mcp.tc](https://mcp.tc/i/auto-qr-assistant-aqr) · [AllMCPs](https://allmcps.com/mcp/auto-qr-assistant-aqr) · [Serverdex](https://serverdex.io/server/io-github-joinwell52-ai-aqr) · [TensorBlock](https://tensorblock.co/mcp/servers/github-joinwell52-ai-aqr-d-84b698b9) · [MCPServers.org](https://mcpservers.org/servers/joinwell52-ai/aqr-d) · [MCP Server Hub](https://mcpserver.dev/s/aqr-auto-qr-assistant_mxr0mmq)。
+
+目录提供产品介绍和安装信息。AQR MCP 在 Windows x64 本机通过 stdio 运行。
 
 ### Windows 桌面版怎么操作
 
@@ -89,8 +98,6 @@ AQR 也可从本仓库的插件市场安装。仍需使用 Windows x64 和带 np
 
 已在同一个宿主手动配置过 AQR 的用户，可选用一种安装方式，避免加载重复的工具。
 
-[mcp.tc 上的 AQR 条目](https://mcp.tc/i/auto-qr-assistant-aqr)
-
 #### MCP 工具
 
 | MCP 工具 | 用途 |
@@ -132,6 +139,15 @@ The current version of AQR is free to download and use, including the Windows in
 
 The current **Windows x64 preview is 0.2.6**. The default installation folder is `%LOCALAPPDATA%\Programs\AQR\0.2.6`. It includes a bilingual desktop guide in `README.md`. To uninstall, find **Auto QR Assistant (AQR)** in Windows Settings under **Apps** or in Control Panel under **Programs and Features**. The release page lists the unsigned installer’s SHA-256 checksum. [Installer release page](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.6)
 
+### Where to find AQR
+
+- **Windows desktop app** — Download `AQR-Setup-x64.exe` from [AQR-D Releases](https://github.com/joinwell52-AI/AQR-D/releases).
+- **Local MCP** — Install [aqr-mcp on npm](https://www.npmjs.com/package/aqr-mcp) or see the [official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joinwell52-AI%2Faqr/versions/latest).
+- **Chinese-language MCP directories** — [AgentHub](https://myagenthub.cn/p/io.github.joinwell52-AI/aqr) · [JinDaGe](https://www.jindage.com/mcp/auto-qr-assistant-aqr).
+- **Other MCP directories** — [mcp.tc](https://mcp.tc/i/auto-qr-assistant-aqr) · [AllMCPs](https://allmcps.com/mcp/auto-qr-assistant-aqr) · [Serverdex](https://serverdex.io/server/io-github-joinwell52-ai-aqr) · [TensorBlock](https://tensorblock.co/mcp/servers/github-joinwell52-ai-aqr-d-84b698b9) · [MCPServers.org](https://mcpservers.org/servers/joinwell52-ai/aqr-d) · [MCP Server Hub](https://mcpserver.dev/s/aqr-auto-qr-assistant_mxr0mmq).
+
+The directories provide product information and setup instructions. AQR MCP runs locally over stdio on Windows x64.
+
 ### Using the Windows desktop app
 
 iPhone (iOS) and iPad (iPadOS) are not supported.
@@ -171,8 +187,6 @@ Before the first run, run `npx.cmd --yes aqr-mcp@0.2.6 --version` in PowerShell 
 | Claude Code | `claude plugin marketplace add joinwell52-AI/AQR-D` | `claude plugin install aqr@aqr-tools` |
 
 Use one installation method per host to avoid loading duplicate AQR tools.
-
-[AQR listing on mcp.tc](https://mcp.tc/i/auto-qr-assistant-aqr)
 
 #### MCP tools
 
