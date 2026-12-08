@@ -1,4 +1,4 @@
-name: Update Windows EXE download badge
+name: Update AQR download badges
 
 on:
   schedule:
@@ -18,30 +18,25 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Count downloads of Windows installers
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Read official counts and update badge images
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          path=assets/windows-exe-downloads.json
-          api="repos/$GITHUB_REPOSITORY/contents/$path"
-          branch=$(gh api "repos/$GITHUB_REPOSITORY" --jq '.default_branch')
-
-          total=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
+          WINDOWS_DOWNLOADS=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
             --jq '.[] | select(.draft | not) | .assets[] | select(.name | test("^AQR-Setup(-.+)?\\.exe$"; "i")) | .download_count' |
             jq -s 'add // 0')
-
-          file=$(gh api --method GET "$api" -f ref="$branch")
-          badge=$(jq -r '.content' <<< "$file" | base64 --decode)
-          echo "Windows installer downloads across public releases: $total"
-          if [[ $(jq -r '.message' <<< "$badge") == "$total" ]]; then
-            exit 0
-          fi
-
-          content=$(jq --arg total "$total" '.message = $total' <<< "$badge" | base64 -w0)
-          gh api --method PUT "$api" \
-            -f branch="$branch" \
-            -f message="Update Windows EXE download count" \
-            -f sha="$(jq -r '.sha' <<< "$file")" \
-            -f content="$content" --silent
+          NPM_VERSION=$(curl -fsS --retry 2 --max-time 15 https://registry.npmjs.org/aqr-mcp/latest | jq -er '.version')
+          NPM_DOWNLOADS=$(curl -fsS --retry 2 --max-time 15 https://api.npmjs.org/downloads/point/last-month/aqr-mcp | jq -er '.downloads')
+          export WINDOWS_DOWNLOADS NPM_VERSION NPM_DOWNLOADS
+          node .github/render-download-badges.mjs
+          jq --arg total "$WINDOWS_DOWNLOADS" '.message = $total' assets/windows-exe-downloads.json > badge.json
+          mv badge.json assets/windows-exe-downloads.json
+          git add assets/npm-version.svg assets/npm-downloads.svg assets/windows-exe-downloads.svg assets/windows-exe-downloads.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update AQR download badges'
+          git push
