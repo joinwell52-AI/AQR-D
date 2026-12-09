@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.joinwell52-AI/aqr",
   "title": "Auto QR Assistant (AQR)",
-  "description": "Control Android apps and automate configured QR sign-ins over USB on Windows x64.",
-  "version": "0.2.6",
+  "description": "Control Android and iPhone apps via USB on Windows. Automate QR sign-ins on compatible Android.",
+  "version": "0.2.24",
   "repository": {
     "url": "https://github.com/joinwell52-AI/AQR-D",
     "source": "github"
@@ -13,7 +13,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "aqr-mcp",
-      "version": "0.2.6",
+      "version": "0.2.24",
       "transport": {
         "type": "stdio"
       }

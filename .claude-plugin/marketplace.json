@@ -6,7 +6,7 @@
     {
       "name": "aqr",
       "source": "./plugins/aqr",
-      "description": "Control Android apps over USB and automate configured QR sign-ins on Windows."
+      "description": "Control Android and iPhone apps over USB and automate QR sign-ins on compatible Android devices on Windows."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "aqr",
-  "version": "0.2.6",
-  "description": "Control Android apps over USB and automate configured QR sign-ins on Windows x64. Requires Node.js 24 or newer with npm.",
+  "version": "0.2.24",
+  "description": "Control Android and iPhone apps over USB and automate QR sign-ins on compatible Android devices on Windows x64. Requires Node.js 24 or newer with npm.",
   "author": { "name": "joinwell52-AI" },
   "homepage": "https://github.com/joinwell52-AI/AQR-D",
   "mcpServers": "./.mcp.json"

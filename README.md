@@ -26,17 +26,17 @@ AQR 当前版本的 Windows 安装版（EXE）和本机 MCP 版均可免费下�
 | 版本 | 下载 | 怎么用 |
 | --- | --- | --- |
 | Windows 安装版 | [AQR-Setup-x64.exe](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.24/AQR-Setup-x64.exe) | 可选简体中文或 English、自定义安装目录，并选择创建桌面和开始菜单快捷方式。安装包已包含 Node.js。 |
-| 本机 MCP 版 | [GitHub 安装包 0.2.24](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.24/aqr-mcp-0.2.24.tgz) · [npm 0.2.6](https://www.npmjs.com/package/aqr-mcp) | 安装后接到支持本机 stdio MCP 的客户端，在聊天里操作。 |
+| 本机 MCP 版 | [GitHub 安装包 0.2.24](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.24/aqr-mcp-0.2.24.tgz) · [npm 0.2.24](https://www.npmjs.com/package/aqr-mcp) | 安装后接到支持本机 stdio MCP 的客户端，在聊天里操作。 |
 
 当前为 **Windows x64 0.2.24 预览版**。默认安装到 `%LOCALAPPDATA%\Programs\AQR\0.2.24`。安装目录的 `README.md` 是双语桌面使用指南。要卸载，请在 Windows「设置 → 应用」或「控制面板 → 程序和功能」中找到「自动扫码助手 (AQR)」。可在发布页核对未签名安装包的 SHA-256。[安装器发布页](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.24)
 
 ### 哪里可以找到 AQR
 
 - **正式下载** — Windows EXE 和 MCP 运行包均在 [AQR-D v0.2.24 发布页](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.24)。
-- **npm 与官方登记** — [npm · aqr-mcp](https://www.npmjs.com/package/aqr-mcp) · [官方 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joinwell52-AI%2Faqr/versions/latest)。这两个渠道当前指向 0.2.6。
+- **npm 与官方登记** — [npm · aqr-mcp](https://www.npmjs.com/package/aqr-mcp) · [官方 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joinwell52-AI%2Faqr/versions/latest)。
 - **中文 MCP 目录** — [AgentHub](https://myagenthub.cn/p/io.github.joinwell52-AI/aqr) · [金大哥](https://www.jindage.com/mcp/auto-qr-assistant-aqr)。
 - **其他 MCP 目录** — [mcp.tc](https://mcp.tc/i/auto-qr-assistant-aqr) · [AllMCPs](https://allmcps.com/mcp/auto-qr-assistant-aqr) · [Serverdex](https://serverdex.io/server/io-github-joinwell52-ai-aqr) · [MCPServers.org](https://mcpservers.org/servers/joinwell52-ai/aqr-d) · [MCP Server Hub](https://mcpserver.dev/s/aqr-auto-qr-assistant_mxr0mmq) · [LobeHub](https://lobehub.com/zh/mcp/joinwell52-ai-aqr-d)。
-- **GitHub 社区收录** — [TensorBlock MCP Index 条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md) · [收录 PR #7183（已合并）](https://github.com/TensorBlock/awesome-mcp-servers/pull/7183)。
+- **GitHub 社区收录** — [TensorBlock MCP Index 条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md) · [收录 PR #7183（已合并）](https://github.com/TensorBlock/awesome-mcp-servers/pull/7183) · [v0.2.24 更新 PR #8666](https://github.com/TensorBlock/awesome-mcp-servers/pull/8666)。
 - **目录更正记录** — AQR 的反馈帮助 AllMCPs 修正了本机 MCP 条目被当作远程端点的问题。[AllMCPs PR #203（已合并）](https://github.com/Jackalope-Dev/all-mcps/pull/203)
 
 目录可能保留较早版本的安装说明。AQR MCP 在 Windows x64 本机通过 stdio 运行。
@@ -85,10 +85,10 @@ iPhone 支持 USB 投屏和操作。电脑相机扫码登录目前仅支持兼�
 
 官方 MCP Registry 已登记 `io.github.joinwell52-AI/aqr`。该条目指向 npm 上的本机 stdio 服务。 [查看官方登记](https://registry.modelcontextprotocol.io/?q=io.github.joinwell52-AI%2Faqr)
 
-需要 Windows x64 和带 npm 的 Node.js 24 或更高版本。先下载上面的 GitHub 运行包，在下载目录用 PowerShell 安装并核对版本。
+需要 Windows x64 和带 npm 的 Node.js 24 或更高版本。在 PowerShell 通过 npm 安装并核对版本。也可以下载上面的 GitHub 运行包进行本地安装。
 
 ```powershell
-npm install --global .\aqr-mcp-0.2.24.tgz
+npm install --global aqr-mcp@0.2.24
 aqr-mcp --version
 ```
 
@@ -106,7 +106,7 @@ args = ["C:/path/to/node_modules/aqr-mcp/bin/launcher.mjs"]
 
 AQR 也可从本仓库的插件市场安装。仍需使用 Windows x64 和带 npm 的 Node.js 24 或更新版本。
 
-首次使用时，先在 PowerShell 运行 `npx.cmd --yes aqr-mcp@0.2.6 --version`，等终端显示 `0.2.6` 后再启动宿主。首次启动 MCP 时还需下载 USB 工具。若宿主连接超时，可先打开已安装的 AQR Windows 桌面版完成初始化，再重启宿主。
+首次使用时，先在 PowerShell 运行 `npx.cmd --yes aqr-mcp@0.2.24 --version`，等终端显示 `0.2.24` 后再启动宿主。首次启动 MCP 时还需下载 USB 工具。若宿主连接超时，可先打开已安装的 AQR Windows 桌面版完成初始化，再重启宿主。
 
 | 宿主 | 添加市场 | 安装 AQR |
 | --- | --- | --- |
@@ -154,17 +154,17 @@ The current version of AQR is free to download and use, including the Windows in
 | Edition | Download | How to use it |
 | --- | --- | --- |
 | Windows installer | [AQR-Setup-x64.exe](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.24/AQR-Setup-x64.exe) | Choose Simplified Chinese or English, set the installation folder, and select desktop and Start menu shortcuts. Node.js is included. |
-| Local MCP | [GitHub package 0.2.24](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.24/aqr-mcp-0.2.24.tgz) · [npm 0.2.6](https://www.npmjs.com/package/aqr-mcp) | Connect a client that supports local stdio MCP and control AQR from chat. |
+| Local MCP | [GitHub package 0.2.24](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.24/aqr-mcp-0.2.24.tgz) · [npm 0.2.24](https://www.npmjs.com/package/aqr-mcp) | Connect a client that supports local stdio MCP and control AQR from chat. |
 
 The current **Windows x64 preview is 0.2.24**. The default installation folder is `%LOCALAPPDATA%\Programs\AQR\0.2.24`. It includes a bilingual desktop guide in `README.md`. To uninstall, find **Auto QR Assistant (AQR)** in Windows Settings under **Apps** or in Control Panel under **Programs and Features**. The release page lists the unsigned installer’s SHA-256 checksum. [Installer release page](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.24)
 
 ### Where to find AQR
 
 - **Official downloads** — Find the Windows installer and local MCP package in [AQR-D v0.2.24 Releases](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.24).
-- **npm and official registry** — [aqr-mcp on npm](https://www.npmjs.com/package/aqr-mcp) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joinwell52-AI%2Faqr/versions/latest). Both currently point to 0.2.6.
+- **npm and official registry** — [aqr-mcp on npm](https://www.npmjs.com/package/aqr-mcp) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joinwell52-AI%2Faqr/versions/latest).
 - **Chinese-language MCP directories** — [AgentHub](https://myagenthub.cn/p/io.github.joinwell52-AI/aqr) · [JinDaGe](https://www.jindage.com/mcp/auto-qr-assistant-aqr).
 - **Other MCP directories** — [mcp.tc](https://mcp.tc/i/auto-qr-assistant-aqr) · [AllMCPs](https://allmcps.com/mcp/auto-qr-assistant-aqr) · [Serverdex](https://serverdex.io/server/io-github-joinwell52-ai-aqr) · [MCPServers.org](https://mcpservers.org/servers/joinwell52-ai/aqr-d) · [MCP Server Hub](https://mcpserver.dev/s/aqr-auto-qr-assistant_mxr0mmq) · [LobeHub](https://lobehub.com/mcp/joinwell52-ai-aqr-d).
-- **GitHub community listings** — [TensorBlock MCP Index entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md) · [Listing PR #7183 (merged)](https://github.com/TensorBlock/awesome-mcp-servers/pull/7183).
+- **GitHub community listings** — [TensorBlock MCP Index entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md) · [Listing PR #7183 (merged)](https://github.com/TensorBlock/awesome-mcp-servers/pull/7183) · [v0.2.24 update PR #8666](https://github.com/TensorBlock/awesome-mcp-servers/pull/8666).
 - **Directory correction** — An AQR report helped AllMCPs fix a bug that treated local MCP listings as remote endpoints. [AllMCPs PR #203 (merged)](https://github.com/Jackalope-Dev/all-mcps/pull/203)
 
 Directories may show setup instructions for older releases. AQR MCP runs locally over stdio on Windows x64.
@@ -196,10 +196,10 @@ iPhone supports USB mirroring and control. PC Mode QR sign-in currently requires
 
 The official MCP Registry lists `io.github.joinwell52-AI/aqr` and links it to the local stdio service on npm. [Registry entry](https://registry.modelcontextprotocol.io/?q=io.github.joinwell52-AI%2Faqr)
 
-MCP requires Windows x64 and Node.js 24 or later with npm. Download the GitHub package above, then install it from its download directory in PowerShell.
+MCP requires Windows x64 and Node.js 24 or later with npm. Install from npm in PowerShell and check the version. The GitHub archive above can also be installed from its download directory.
 
 ```powershell
-npm install --global .\aqr-mcp-0.2.24.tgz
+npm install --global aqr-mcp@0.2.24
 aqr-mcp --version
 ```
 
@@ -211,7 +211,7 @@ To report a problem or suggest an improvement, ask “How do I send feedback abo
 
 You can also install AQR from this repository's plugin marketplace. It requires Windows x64 and Node.js 24 or later with npm.
 
-Before the first run, run `npx.cmd --yes aqr-mcp@0.2.6 --version` in PowerShell and wait for `0.2.6` before starting the host. The MCP server also downloads the USB tools on its first launch. If the host times out, open the installed AQR Windows desktop app once to complete setup, then restart the host.
+Before the first run, run `npx.cmd --yes aqr-mcp@0.2.24 --version` in PowerShell and wait for `0.2.24` before starting the host. The MCP server also downloads the USB tools on its first launch. If the host times out, open the installed AQR Windows desktop app once to complete setup, then restart the host.
 
 | Host | Add the marketplace | Install AQR |
 | --- | --- | --- |
