@@ -2,7 +2,9 @@
 
 在电脑上操作手机 App，登录电脑客户端或网页时，由手机 App 自动扫码。
 
-[![Windows x64 下载](https://img.shields.io/badge/Windows-x64-086d69?labelColor=18353a)](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.6)
+Windows 桌面版可通过 USB 操作安卓、兼容鸿蒙和 iPhone。电脑相机扫码登录适用于兼容的安卓手机。
+
+[![Windows x64 下载](https://img.shields.io/badge/Windows-x64-086d69?labelColor=18353a)](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.24)
 [![npm 版本](assets/npm-version.svg)](https://www.npmjs.com/package/aqr-mcp)
 [![官方 MCP Registry](https://img.shields.io/badge/MCP%20Registry-listed-086d69?labelColor=18353a)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joinwell52-AI%2Faqr/versions/latest)
 
@@ -23,25 +25,25 @@ AQR 当前版本的 Windows 安装版（EXE）和本机 MCP 版均可免费下�
 
 | 版本 | 下载 | 怎么用 |
 | --- | --- | --- |
-| Windows 安装版 | [AQR-Setup-x64.exe](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.6/AQR-Setup-x64.exe) | 可选简体中文或 English、自定义安装目录，并选择创建桌面和开始菜单快捷方式。安装包已包含 Node.js。 |
-| 本机 MCP 版 | [GitHub 安装包 0.2.6](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.6/aqr-mcp-0.2.6.tgz) · [npm](https://www.npmjs.com/package/aqr-mcp) | 安装后接到支持本机 stdio MCP 的客户端，在聊天里操作。 |
+| Windows 安装版 | [AQR-Setup-x64.exe](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.24/AQR-Setup-x64.exe) | 可选简体中文或 English、自定义安装目录，并选择创建桌面和开始菜单快捷方式。安装包已包含 Node.js。 |
+| 本机 MCP 版 | [GitHub 安装包 0.2.24](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.24/aqr-mcp-0.2.24.tgz) · [npm 0.2.6](https://www.npmjs.com/package/aqr-mcp) | 安装后接到支持本机 stdio MCP 的客户端，在聊天里操作。 |
 
-当前为 **Windows x64 0.2.6 预览版**。默认安装到 `%LOCALAPPDATA%\Programs\AQR\0.2.6`。安装目录的 `README.md` 是双语桌面使用指南。要卸载，请在 Windows「设置 → 应用」或「控制面板 → 程序和功能」中找到「自动扫码助手 (AQR)」。可在发布页核对未签名安装包的 SHA-256。[安装器发布页](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.6)
+当前为 **Windows x64 0.2.24 预览版**。默认安装到 `%LOCALAPPDATA%\Programs\AQR\0.2.24`。安装目录的 `README.md` 是双语桌面使用指南。要卸载，请在 Windows「设置 → 应用」或「控制面板 → 程序和功能」中找到「自动扫码助手 (AQR)」。可在发布页核对未签名安装包的 SHA-256。[安装器发布页](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.24)
 
 ### 哪里可以找到 AQR
 
-- **Windows 桌面版** — 在 [AQR-D 发布页](https://github.com/joinwell52-AI/AQR-D/releases) 下载 `AQR-Setup-x64.exe`。
-- **本机 MCP** — 从 [npm · aqr-mcp](https://www.npmjs.com/package/aqr-mcp) 安装，或查看 [官方 MCP Registry 登记](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joinwell52-AI%2Faqr/versions/latest)。
+- **正式下载** — Windows EXE 和 MCP 运行包均在 [AQR-D v0.2.24 发布页](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.24)。
+- **npm 与官方登记** — [npm · aqr-mcp](https://www.npmjs.com/package/aqr-mcp) · [官方 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joinwell52-AI%2Faqr/versions/latest)。这两个渠道当前指向 0.2.6。
 - **中文 MCP 目录** — [AgentHub](https://myagenthub.cn/p/io.github.joinwell52-AI/aqr) · [金大哥](https://www.jindage.com/mcp/auto-qr-assistant-aqr)。
-- **其他 MCP 目录** — [mcp.tc](https://mcp.tc/i/auto-qr-assistant-aqr) · [AllMCPs](https://allmcps.com/mcp/auto-qr-assistant-aqr) · [Serverdex](https://serverdex.io/server/io-github-joinwell52-ai-aqr) · [TensorBlock](https://tensorblock.co/mcp/servers/github-joinwell52-ai-aqr-d-84b698b9) · [MCPServers.org](https://mcpservers.org/servers/joinwell52-ai/aqr-d) · [MCP Server Hub](https://mcpserver.dev/s/aqr-auto-qr-assistant_mxr0mmq)。
+- **其他 MCP 目录** — [mcp.tc](https://mcp.tc/i/auto-qr-assistant-aqr) · [AllMCPs](https://allmcps.com/mcp/auto-qr-assistant-aqr) · [Serverdex](https://serverdex.io/server/io-github-joinwell52-ai-aqr) · [MCPServers.org](https://mcpservers.org/servers/joinwell52-ai/aqr-d) · [MCP Server Hub](https://mcpserver.dev/s/aqr-auto-qr-assistant_mxr0mmq) · [LobeHub](https://lobehub.com/zh/mcp/joinwell52-ai-aqr-d)。
+- **GitHub 社区收录** — [TensorBlock MCP Index 条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md) · [收录 PR #7183（已合并）](https://github.com/TensorBlock/awesome-mcp-servers/pull/7183)。
+- **目录更正记录** — AQR 的反馈帮助 AllMCPs 修正了本机 MCP 条目被当作远程端点的问题。[AllMCPs PR #203（已合并）](https://github.com/Jackalope-Dev/all-mcps/pull/203)
 
-目录提供产品介绍和安装信息。AQR MCP 在 Windows x64 本机通过 stdio 运行。
+目录可能保留较早版本的安装说明。AQR MCP 在 Windows x64 本机通过 stdio 运行。
 
 ### Windows 桌面版怎么操作
 
-暂不支持 iPhone（iOS）和 iPad（iPadOS）。
-
-首次连接手机时，用 USB 数据线连接电脑，在手机的 USB 用途中选择「文件传输」。在「关于手机」中连续点击版本号开启开发者模式，再进入「开发者选项」打开「USB 调试」。手机弹出授权时点「允许」，再回到 AQR 点「刷新设备」。首次使用默认配置时，AQR 会下载并校验 USB 工具。
+连接安卓手机时，用 USB 数据线连接电脑，在手机的 USB 用途中选择「文件传输」。在「关于手机」中连续点击版本号开启开发者模式，再进入「开发者选项」打开「USB 调试」。手机弹出授权时点「允许」，再回到 AQR 点「刷新设备」。首次使用默认配置时，AQR 会下载并校验 USB 工具。
 
 #### 1. 主界面
 
@@ -66,14 +68,27 @@ AQR 当前版本的 Windows 安装版（EXE）和本机 MCP 版均可免费下�
 2. 画面来源选「电脑窗口截图」，在「选取窗口」中选中 Windows 微信并点「选取」。在预览里框住登录二维码，保留四周白边。也可用 `Win+Shift+S` 截图，在对话框内用 `Ctrl+V` 粘贴，或选「本地图片」。这些方式均无需 OBS。上图的二维码仅用于演示框选。
 3. 点击「打开应用」，在手机微信独立窗口点「＋ → 扫一扫」。若出现登录确认，核对本次登录并确认。Windows 微信显示会话列表后，点击「关闭电脑模式」释放相机会话。
 
+#### iPhone 连接和投屏
+
+1. 用 USB 连接 iPhone，在手机上确认「信任此电脑」并开启「开发者模式」。在 AQR 点「刷新设备」，选中 iPhone。
+2. 首次使用从 AQR 打开「iPhone 安装向导」。向导会准备 Windows 组件并引导安装 WebDriverAgent（WDA）。按提示完成 Apple 账户验证和 iPhone 上的信任确认。换手机或签名到期后，可再次打开向导。
+3. 在应用列表点「打开」。独立预览显示这台 iPhone 当前的前台画面，可点按、滑动和输入，也可切换后台 App。连接多台手机时，可切换设备或并排显示它们当前的画面。
+
+| 投屏方式 | 要求 |
+| --- | --- |
+| WDA 兼容 | AQR 要求 iOS 17.4.1 或以上，并已安装有效签名的 WDA。v0.2.24 改善了滑动响应和画面刷新。 |
+| 原生投屏 | AQR 在 iOS 27 或以上提供此选项。首次使用通过向导准备原生组件，实际可用性以设备检测为准。 |
+
+iPhone 支持 USB 投屏和操作。电脑相机扫码登录目前仅支持兼容的安卓设备。iPad 暂未适配。
+
 ### 本机 MCP
 
 官方 MCP Registry 已登记 `io.github.joinwell52-AI/aqr`。该条目指向 npm 上的本机 stdio 服务。 [查看官方登记](https://registry.modelcontextprotocol.io/?q=io.github.joinwell52-AI%2Faqr)
 
-需要 Windows x64 和带 npm 的 Node.js 24 或更高版本。可以通过 npm 安装当前版本，也可以下载上面的 GitHub 安装包。在 PowerShell 中运行以下命令安装并核对版本。
+需要 Windows x64 和带 npm 的 Node.js 24 或更高版本。先下载上面的 GitHub 运行包，在下载目录用 PowerShell 安装并核对版本。
 
 ```powershell
-npm install --global aqr-mcp@latest
+npm install --global .\aqr-mcp-0.2.24.tgz
 aqr-mcp --version
 ```
 
@@ -109,6 +124,8 @@ AQR 也可从本仓库的插件市场安装。仍需使用 Windows x64 和带 np
 | `android_qr_start` | 创建任务或分步执行。可打开手机 App、点按、送码以及保存已验证的方案。 |
 | `android_qr_login` | 为已配置的流程自动取码、扫码、确认并核对电脑端结果。Windows 微信需先配置登录后的验证控件。 |
 | `android_qr_status` | 查看实时窗口截图、执行进度和登录回执。 |
+| `android_qr_query_violations` | 在 v0.2.24 中读取交管 12123 App 的可选单位或指定单位的未处理违法列表。 |
+| `ios_phone` | v0.2.24 完成 WDA 向导后可用。通过 USB 打开 iPhone App、读控件、截图、点按、滑动和输入。 |
 
 可以在聊天里说「打开自动扫码助手主界面」「用 AQR 打开手机微信」或「用 AQR 登录电脑微信，看到会话列表后告诉我」。首次登录时提供 Windows 微信的 EXE 路径，宿主可通过 `android_qr_start` 分步执行。配置好微信的登录成功控件后，可改用 `android_qr_login`。只通过 MCP 执行任务时，AQR 桌面主界面可以保持关闭。 [微信 MCP 调用示例](https://www.npmjs.com/package/aqr-mcp)
 
@@ -121,14 +138,14 @@ MCP 在后台检查 npm，并核对官方 GitHub 发布包的摘要。通过自�
 | 投屏与操作 | 需要 ADB 和已授权的 USB 调试。支持打开 App、主屏投屏、鼠标和键盘操作，兼容的 App 可独立开窗。已在 Android 10 实测主屏投屏。 | 电脑需安装 HDC，手机需授权 USB 调试。桌面版支持打开 App、主屏预览、点击和滑动。 |
 | 电脑相机（扫码） | 需要 Android 16 或更高版本、可用的系统虚拟相机和已有的系统应用串流关联。 | 暂不支持。 |
 
-- **找不到手机。** 在手机上确认 USB 用途是「文件传输」，USB 调试已开启并允许当前电脑，然后刷新设备。连接了多台手机时，先保留要操作的一台。
+- **找不到手机。** 安卓或兼容鸿蒙检查 USB 文件传输和调试授权。iPhone 检查数据线和「信任此电脑」，然后在 AQR 刷新设备。
 - **HarmonyOS 4.2.0。** 提供 ADB 的机型可使用安卓连接方式。已在一台华为真机上验证 USB 连接、应用列表和图标。
 - **需要装手机 APK 吗？** 普通 App 窗口和电脑模式无需在手机安装 AQR APK。
 - **扫码后怎样确认？** 以电脑端的结果为准。微信示例以 Windows 微信出现会话列表为验收标志。
 
 ## English
 
-Use Android apps on your PC. When you sign in to a desktop app or website, AQR sends the QR image to the Android app so it can scan the code.
+Use Android, compatible HarmonyOS devices, and iPhone apps on Windows over USB. PC Mode sends a desktop sign-in QR image to an app on a compatible Android device for scanning.
 
 ### Download and install
 
@@ -136,25 +153,25 @@ The current version of AQR is free to download and use, including the Windows in
 
 | Edition | Download | How to use it |
 | --- | --- | --- |
-| Windows installer | [AQR-Setup-x64.exe](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.6/AQR-Setup-x64.exe) | Choose Simplified Chinese or English, set the installation folder, and select desktop and Start menu shortcuts. Node.js is included. |
-| Local MCP | [GitHub package 0.2.6](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.6/aqr-mcp-0.2.6.tgz) · [npm](https://www.npmjs.com/package/aqr-mcp) | Connect a client that supports local stdio MCP and control AQR from chat. |
+| Windows installer | [AQR-Setup-x64.exe](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.24/AQR-Setup-x64.exe) | Choose Simplified Chinese or English, set the installation folder, and select desktop and Start menu shortcuts. Node.js is included. |
+| Local MCP | [GitHub package 0.2.24](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.24/aqr-mcp-0.2.24.tgz) · [npm 0.2.6](https://www.npmjs.com/package/aqr-mcp) | Connect a client that supports local stdio MCP and control AQR from chat. |
 
-The current **Windows x64 preview is 0.2.6**. The default installation folder is `%LOCALAPPDATA%\Programs\AQR\0.2.6`. It includes a bilingual desktop guide in `README.md`. To uninstall, find **Auto QR Assistant (AQR)** in Windows Settings under **Apps** or in Control Panel under **Programs and Features**. The release page lists the unsigned installer’s SHA-256 checksum. [Installer release page](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.6)
+The current **Windows x64 preview is 0.2.24**. The default installation folder is `%LOCALAPPDATA%\Programs\AQR\0.2.24`. It includes a bilingual desktop guide in `README.md`. To uninstall, find **Auto QR Assistant (AQR)** in Windows Settings under **Apps** or in Control Panel under **Programs and Features**. The release page lists the unsigned installer’s SHA-256 checksum. [Installer release page](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.24)
 
 ### Where to find AQR
 
-- **Windows desktop app** — Download `AQR-Setup-x64.exe` from [AQR-D Releases](https://github.com/joinwell52-AI/AQR-D/releases).
-- **Local MCP** — Install [aqr-mcp on npm](https://www.npmjs.com/package/aqr-mcp) or see the [official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joinwell52-AI%2Faqr/versions/latest).
+- **Official downloads** — Find the Windows installer and local MCP package in [AQR-D v0.2.24 Releases](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.24).
+- **npm and official registry** — [aqr-mcp on npm](https://www.npmjs.com/package/aqr-mcp) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joinwell52-AI%2Faqr/versions/latest). Both currently point to 0.2.6.
 - **Chinese-language MCP directories** — [AgentHub](https://myagenthub.cn/p/io.github.joinwell52-AI/aqr) · [JinDaGe](https://www.jindage.com/mcp/auto-qr-assistant-aqr).
-- **Other MCP directories** — [mcp.tc](https://mcp.tc/i/auto-qr-assistant-aqr) · [AllMCPs](https://allmcps.com/mcp/auto-qr-assistant-aqr) · [Serverdex](https://serverdex.io/server/io-github-joinwell52-ai-aqr) · [TensorBlock](https://tensorblock.co/mcp/servers/github-joinwell52-ai-aqr-d-84b698b9) · [MCPServers.org](https://mcpservers.org/servers/joinwell52-ai/aqr-d) · [MCP Server Hub](https://mcpserver.dev/s/aqr-auto-qr-assistant_mxr0mmq).
+- **Other MCP directories** — [mcp.tc](https://mcp.tc/i/auto-qr-assistant-aqr) · [AllMCPs](https://allmcps.com/mcp/auto-qr-assistant-aqr) · [Serverdex](https://serverdex.io/server/io-github-joinwell52-ai-aqr) · [MCPServers.org](https://mcpservers.org/servers/joinwell52-ai/aqr-d) · [MCP Server Hub](https://mcpserver.dev/s/aqr-auto-qr-assistant_mxr0mmq) · [LobeHub](https://lobehub.com/mcp/joinwell52-ai-aqr-d).
+- **GitHub community listings** — [TensorBlock MCP Index entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md) · [Listing PR #7183 (merged)](https://github.com/TensorBlock/awesome-mcp-servers/pull/7183).
+- **Directory correction** — An AQR report helped AllMCPs fix a bug that treated local MCP listings as remote endpoints. [AllMCPs PR #203 (merged)](https://github.com/Jackalope-Dev/all-mcps/pull/203)
 
-The directories provide product information and setup instructions. AQR MCP runs locally over stdio on Windows x64.
+Directories may show setup instructions for older releases. AQR MCP runs locally over stdio on Windows x64.
 
 ### Using the Windows desktop app
 
-iPhone (iOS) and iPad (iPadOS) are not supported.
-
-Connect the phone with a USB data cable and select **File transfer** in the phone’s USB options. In **About phone**, tap **Build number** repeatedly to enable developer mode. Then turn on **USB debugging** in **Developer options**, tap **Allow** if prompted, and select **Refresh device** in AQR. On first use with the default configuration, AQR downloads and verifies its USB tools.
+For Android, connect the phone with a USB data cable and select **File transfer** in the phone’s USB options. In **About phone**, tap **Build number** repeatedly to enable developer mode. Then turn on **USB debugging** in **Developer options**, tap **Allow** if prompted, and select **Refresh device** in AQR. On first use with the default configuration, AQR downloads and verifies its USB tools.
 
 1. **Main window.** Select **Refresh device** to detect the current USB phone. Search for WeChat and click **Open** to use it in a separate window. The right panel lists open windows and contains the connection guide.
 2. **PC Mode.** Display the sign-in QR code in WeChat for Windows. Choose **Switch account** if only the previous account’s sign-in button is visible. In AQR, open **Computer mode**, select WeChat as the phone app, capture the Windows WeChat window, and crop to the QR code with its white margin. You can also capture with `Win+Shift+S` and paste with `Ctrl+V`, or select a local image. These options work without OBS.
@@ -162,14 +179,27 @@ Connect the phone with a USB data cable and select **File transfer** in the phon
 
 Select **Feedback** in the upper-right corner to open the form in your browser. Write your feedback and select **Submit**. [Send feedback](https://joinwell52-ai.github.io/AQR-D/#feedback)
 
+#### iPhone setup and mirroring
+
+1. Connect the iPhone with a USB data cable. Tap **Trust This Computer** on the phone and enable **Developer Mode**. In AQR, refresh devices and select the iPhone.
+2. On first use, open **iPhone Setup** in AQR. The wizard prepares the Windows components and guides you through installing WebDriverAgent (WDA). Complete any Apple account verification and iPhone trust prompts. Run the wizard again for a different phone or when the signature expires.
+3. Select **Open** next to an app. The separate preview shows the iPhone’s current foreground screen. You can tap, swipe, type, and switch to a running app. With multiple USB phones connected, switch devices or view their current screens side by side.
+
+| Mirroring mode | Requirements |
+| --- | --- |
+| WDA compatibility | AQR requires iOS 17.4.1 or later and a correctly signed WDA installation. v0.2.24 improves swipe response and screen refresh. |
+| Native mirroring | AQR offers this option on iOS 27 or later. Use the wizard to prepare the native components. Availability depends on the device check. |
+
+iPhone supports USB mirroring and control. PC Mode QR sign-in currently requires a compatible Android device. iPad support has yet to be added.
+
 ### Local MCP setup
 
 The official MCP Registry lists `io.github.joinwell52-AI/aqr` and links it to the local stdio service on npm. [Registry entry](https://registry.modelcontextprotocol.io/?q=io.github.joinwell52-AI%2Faqr)
 
-MCP requires Windows x64 and Node.js 24 or later with npm. Install the current version from npm or use the GitHub package linked above.
+MCP requires Windows x64 and Node.js 24 or later with npm. Download the GitHub package above, then install it from its download directory in PowerShell.
 
 ```powershell
-npm install --global aqr-mcp@latest
+npm install --global .\aqr-mcp-0.2.24.tgz
 aqr-mcp --version
 ```
 
@@ -199,6 +229,8 @@ Use one installation method per host to avoid loading duplicate AQR tools.
 | `android_qr_start` | Create a task or run individual actions such as opening an app, clicking, feeding a code, or saving a verified plan. |
 | `android_qr_login` | Capture a code, scan it, confirm the sign-in, and verify the PC result for configured flows. WeChat for Windows needs a configured signed-in control. |
 | `android_qr_status` | Get a current window screenshot, progress, or a sign-in receipt. |
+| `android_qr_query_violations` | In v0.2.24, read the company options or the pending violations list for a selected company in the 12123 app. |
+| `ios_phone` | Available in v0.2.24 after WDA setup. Open iPhone apps over USB, read controls, take screenshots, tap, swipe, and type. |
 
 Try “Open the Auto QR Assistant main window,” “Open WeChat on my phone with AQR,” or “Use AQR to sign in to WeChat for Windows and tell me when the chat list appears.” For initial setup, provide the Windows WeChat EXE path so the host can run the steps through `android_qr_start`. Once the signed-in control has been configured, use `android_qr_login`. The main desktop window can stay closed during a chat-driven task. [WeChat MCP example](https://www.npmjs.com/package/aqr-mcp)
 
@@ -211,7 +243,7 @@ MCP checks npm for updates in the background and cross-checks the archive agains
 | Mirroring and control | Uses ADB and authorized USB debugging. Open apps, mirror the main screen with mouse and keyboard control, or open compatible apps in separate windows. Main-screen mirroring was tested on Android 10. | Install HDC on the PC and authorize USB debugging. The desktop app can launch apps and preview the main screen with click and swipe control. |
 | Computer camera for QR scanning | Requires Android 16 or later, a working system virtual camera, and an existing system app streaming association. | Currently unavailable. |
 
-- If AQR cannot find your phone, select **File transfer**, verify that USB debugging is on and that the PC is authorized, then refresh devices. Connect one phone at a time.
+- If AQR cannot find your phone, check **File transfer** and the USB debugging authorization for Android or compatible HarmonyOS devices. On iPhone, check the USB cable and **Trust This Computer**, then refresh devices in AQR.
 - HarmonyOS devices with ADB can use the Android connection. USB connection, app listing, and icons were verified on a Huawei phone running HarmonyOS 4.2.0.
 - Standard app windows and PC Mode work without installing the AQR APK on the phone.
 - Verify the result on the PC. For WeChat, look for the chat list in the Windows client.
