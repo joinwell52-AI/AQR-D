@@ -4,7 +4,9 @@
 
 Windows 桌面版可通过 USB 操作安卓、兼容鸿蒙和 iPhone。电脑相机扫码登录适用于兼容的安卓手机。
 
-[![Windows x64 下载](https://img.shields.io/badge/Windows-x64-086d69?labelColor=18353a)](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.24)
+**0.2.27 新增原生鸿蒙 MCP 控制。** `harmony_phone` 可以通过 HDC 在聊天里打开 App、读取控件、截图、点击和滑动。已在 Mate 60 Pro 实测。仅使用 MCP 时，无需安装 Windows EXE，也无需在手机安装 AQR。
+
+[![Windows x64 下载](https://img.shields.io/badge/Windows-x64-086d69?labelColor=18353a)](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.27)
 [![npm 版本](assets/npm-version.svg)](https://www.npmjs.com/package/aqr-mcp)
 [![官方 MCP Registry](https://img.shields.io/badge/MCP%20Registry-listed-086d69?labelColor=18353a)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joinwell52-AI%2Faqr/versions/latest)
 
@@ -25,18 +27,18 @@ AQR 当前版本的 Windows 安装版（EXE）和本机 MCP 版均可免费下�
 
 | 版本 | 下载 | 怎么用 |
 | --- | --- | --- |
-| Windows 安装版 | [AQR-Setup-x64.exe](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.24/AQR-Setup-x64.exe) | 可选简体中文或 English、自定义安装目录，并选择创建桌面和开始菜单快捷方式。安装包已包含 Node.js。 |
-| 本机 MCP 版 | [GitHub 安装包 0.2.24](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.24/aqr-mcp-0.2.24.tgz) · [npm 0.2.24](https://www.npmjs.com/package/aqr-mcp) | 安装后接到支持本机 stdio MCP 的客户端，在聊天里操作。 |
+| Windows 安装版 | [AQR-Setup-x64.exe](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.27/AQR-Setup-x64.exe) | 可选简体中文或 English、自定义安装目录，并选择创建桌面和开始菜单快捷方式。安装包已包含 Node.js。 |
+| 本机 MCP 版 | [GitHub 安装包 0.2.27](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.27/aqr-mcp-0.2.27.tgz) · [npm 0.2.27](https://www.npmjs.com/package/aqr-mcp) | 安装后接到支持本机 stdio MCP 的客户端，在聊天里操作。 |
 
-当前为 **Windows x64 0.2.24 预览版**。默认安装到 `%LOCALAPPDATA%\Programs\AQR\0.2.24`。安装目录的 `README.md` 是双语桌面使用指南。要卸载，请在 Windows「设置 → 应用」或「控制面板 → 程序和功能」中找到「自动扫码助手 (AQR)」。可在发布页核对未签名安装包的 SHA-256。[安装器发布页](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.24)
+当前为 **Windows x64 0.2.27 预览版**。默认安装到 `%LOCALAPPDATA%\Programs\AQR\0.2.27`。安装目录的 `README.md` 是双语桌面使用指南。要卸载，请在 Windows「设置 → 应用」或「控制面板 → 程序和功能」中找到「自动扫码助手 (AQR)」。可在发布页核对未签名安装包的 SHA-256。[安装器发布页](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.27)
 
 ### 哪里可以找到 AQR
 
-- **正式下载** — Windows EXE 和 MCP 运行包均在 [AQR-D v0.2.24 发布页](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.24)。
+- **正式下载** — Windows EXE 和 MCP 运行包均在 [AQR-D v0.2.27 发布页](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.27)。
 - **npm 与官方登记** — [npm · aqr-mcp](https://www.npmjs.com/package/aqr-mcp) · [官方 MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joinwell52-AI%2Faqr/versions/latest)。
 - **中文 MCP 目录** — [AgentHub](https://myagenthub.cn/p/io.github.joinwell52-AI/aqr) · [金大哥](https://www.jindage.com/mcp/auto-qr-assistant-aqr)。
 - **其他 MCP 目录** — [mcp.tc](https://mcp.tc/i/auto-qr-assistant-aqr) · [AllMCPs](https://allmcps.com/mcp/auto-qr-assistant-aqr) · [Serverdex](https://serverdex.io/server/io-github-joinwell52-ai-aqr) · [MCPServers.org](https://mcpservers.org/servers/joinwell52-ai/aqr-d) · [MCP Server Hub](https://mcpserver.dev/s/aqr-auto-qr-assistant_mxr0mmq) · [LobeHub](https://lobehub.com/zh/mcp/joinwell52-ai-aqr-d)。
-- **GitHub 社区收录** — [TensorBlock MCP Index 条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md) · [收录 PR #7183（已合并）](https://github.com/TensorBlock/awesome-mcp-servers/pull/7183) · [v0.2.24 更新 PR #8666](https://github.com/TensorBlock/awesome-mcp-servers/pull/8666)。
+- **GitHub 社区收录** — [TensorBlock MCP Index 条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md) · [收录 PR #7183（已合并）](https://github.com/TensorBlock/awesome-mcp-servers/pull/7183) · [v0.2.24 更新 PR #8666（已合并）](https://github.com/TensorBlock/awesome-mcp-servers/pull/8666)。
 - **目录更正记录** — AQR 的反馈帮助 AllMCPs 修正了本机 MCP 条目被当作远程端点的问题。[AllMCPs PR #203（已合并）](https://github.com/Jackalope-Dev/all-mcps/pull/203)
 
 目录可能保留较早版本的安装说明。AQR MCP 在 Windows x64 本机通过 stdio 运行。
@@ -70,13 +72,14 @@ AQR 当前版本的 Windows 安装版（EXE）和本机 MCP 版均可免费下�
 
 #### iPhone 连接和投屏
 
+
 1. 用 USB 连接 iPhone，在手机上确认「信任此电脑」并开启「开发者模式」。在 AQR 点「刷新设备」，选中 iPhone。
 2. 首次使用从 AQR 打开「iPhone 安装向导」。向导会准备 Windows 组件并引导安装 WebDriverAgent（WDA）。按提示完成 Apple 账户验证和 iPhone 上的信任确认。换手机或签名到期后，可再次打开向导。
 3. 在应用列表点「打开」。独立预览显示这台 iPhone 当前的前台画面，可点按、滑动和输入，也可切换后台 App。连接多台手机时，可切换设备或并排显示它们当前的画面。
 
 | 投屏方式 | 要求 |
 | --- | --- |
-| WDA 兼容 | AQR 要求 iOS 17.4.1 或以上，并已安装有效签名的 WDA。v0.2.24 改善了滑动响应和画面刷新。 |
+| WDA 兼容 | AQR 要求 iOS 17.4.1 或以上，并已安装有效签名的 WDA。 |
 | 原生投屏 | AQR 在 iOS 27 或以上提供此选项。首次使用通过向导准备原生组件，实际可用性以设备检测为准。 |
 
 iPhone 支持 USB 投屏和操作。电脑相机扫码登录目前仅支持兼容的安卓设备。iPad 暂未适配。
@@ -88,7 +91,7 @@ iPhone 支持 USB 投屏和操作。电脑相机扫码登录目前仅支持兼�
 需要 Windows x64 和带 npm 的 Node.js 24 或更高版本。在 PowerShell 通过 npm 安装并核对版本。也可以下载上面的 GitHub 运行包进行本地安装。
 
 ```powershell
-npm install --global aqr-mcp@0.2.24
+npm install --global aqr-mcp@0.2.27
 aqr-mcp --version
 ```
 
@@ -106,7 +109,7 @@ args = ["C:/path/to/node_modules/aqr-mcp/bin/launcher.mjs"]
 
 AQR 也可从本仓库的插件市场安装。仍需使用 Windows x64 和带 npm 的 Node.js 24 或更新版本。
 
-首次使用时，先在 PowerShell 运行 `npx.cmd --yes aqr-mcp@0.2.24 --version`，等终端显示 `0.2.24` 后再启动宿主。首次启动 MCP 时还需下载 USB 工具。若宿主连接超时，可先打开已安装的 AQR Windows 桌面版完成初始化，再重启宿主。
+首次使用时，先在 PowerShell 运行 `npx.cmd --yes aqr-mcp@0.2.27 --version`，等终端显示 `0.2.27` 后再启动宿主。首次启动 MCP 时还需下载 USB 工具。若宿主连接超时，可从同一个 npm 包运行 aqr-mcp --desktop 完成初始化，再重启宿主。
 
 | 宿主 | 添加市场 | 安装 AQR |
 | --- | --- | --- |
@@ -124,8 +127,11 @@ AQR 也可从本仓库的插件市场安装。仍需使用 Windows x64 和带 np
 | `android_qr_start` | 创建任务或分步执行。可打开手机 App、点按、送码以及保存已验证的方案。 |
 | `android_qr_login` | 为已配置的流程自动取码、扫码、确认并核对电脑端结果。Windows 微信需先配置登录后的验证控件。 |
 | `android_qr_status` | 查看实时窗口截图、执行进度和登录回执。 |
-| `android_qr_query_violations` | 在 v0.2.24 中读取交管 12123 App 的可选单位或指定单位的未处理违法列表。 |
-| `ios_phone` | v0.2.24 完成 WDA 向导后可用。通过 USB 打开 iPhone App、读控件、截图、点按、滑动和输入。 |
+| `android_qr_query_violations` | 读取交管 12123 App 的可选单位或指定单位的未处理违法列表。 |
+| `ios_phone` | 完成 WDA 向导后可用。通过 USB 打开 iPhone App、读控件、截图、点按、滑动和输入。 |
+| `harmony_phone` | 通过 Windows HDC 连接原生鸿蒙。可打开 App、读控件、截图、点按和滑动。 |
+
+鸿蒙用户可以在聊天里说「用 AQR 打开鸿蒙上的设置」。Windows 需要有可用的 HDC，手机需要允许 USB 调试。AQR 可复用独立的 `hdc.exe` 和 `libusb_shared.dll`，缺少 HDC 时可以从 AQR 主界面打开「鸿蒙 HDC 安装向导」。[华为 HDC 指引](https://developer.huawei.com/consumer/en/doc/harmonyos-guides/hdc/)
 
 可以在聊天里说「打开自动扫码助手主界面」「用 AQR 打开手机微信」或「用 AQR 登录电脑微信，看到会话列表后告诉我」。首次登录时提供 Windows 微信的 EXE 路径，宿主可通过 `android_qr_start` 分步执行。配置好微信的登录成功控件后，可改用 `android_qr_login`。只通过 MCP 执行任务时，AQR 桌面主界面可以保持关闭。 [微信 MCP 调用示例](https://www.npmjs.com/package/aqr-mcp)
 
@@ -135,7 +141,7 @@ MCP 在后台检查 npm，并核对官方 GitHub 发布包的摘要。通过自�
 
 | 功能 | 安卓 | 原生鸿蒙 |
 | --- | --- | --- |
-| 投屏与操作 | 需要 ADB 和已授权的 USB 调试。支持打开 App、主屏投屏、鼠标和键盘操作，兼容的 App 可独立开窗。已在 Android 10 实测主屏投屏。 | 电脑需安装 HDC，手机需授权 USB 调试。桌面版支持打开 App、主屏预览、点击和滑动。 |
+| 投屏与操作 | 需要 ADB 和已授权的 USB 调试。支持打开 App、主屏投屏、鼠标和键盘操作，兼容的 App 可独立开窗。已在 Android 10 实测主屏投屏。 | 需要 Windows HDC 和手机 USB 调试。桌面可预览主屏、点击和滑动。MCP 可直接打开 App、读取控件和截图。 |
 | 电脑相机（扫码） | 需要 Android 16 或更高版本、可用的系统虚拟相机和已有的系统应用串流关联。 | 暂不支持。 |
 
 - **找不到手机。** 安卓或兼容鸿蒙检查 USB 文件传输和调试授权。iPhone 检查数据线和「信任此电脑」，然后在 AQR 刷新设备。
@@ -147,24 +153,26 @@ MCP 在后台检查 npm，并核对官方 GitHub 发布包的摘要。通过自�
 
 Use Android, compatible HarmonyOS devices, and iPhone apps on Windows over USB. PC Mode sends a desktop sign-in QR image to an app on a compatible Android device for scanning.
 
+**0.2.27 adds native HarmonyOS MCP control.** `harmony_phone` opens apps, reads controls, captures screenshots, taps, and swipes over HDC. Tested on the Mate 60 Pro. MCP-only users can use it without the Windows EXE or a phone app.
+
 ### Download and install
 
 The current version of AQR is free to download and use, including the Windows installer (EXE) and the local MCP edition. Pricing for future versions and new features will be stated in the corresponding release notes.
 
 | Edition | Download | How to use it |
 | --- | --- | --- |
-| Windows installer | [AQR-Setup-x64.exe](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.24/AQR-Setup-x64.exe) | Choose Simplified Chinese or English, set the installation folder, and select desktop and Start menu shortcuts. Node.js is included. |
-| Local MCP | [GitHub package 0.2.24](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.24/aqr-mcp-0.2.24.tgz) · [npm 0.2.24](https://www.npmjs.com/package/aqr-mcp) | Connect a client that supports local stdio MCP and control AQR from chat. |
+| Windows installer | [AQR-Setup-x64.exe](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.27/AQR-Setup-x64.exe) | Choose Simplified Chinese or English, set the installation folder, and select desktop and Start menu shortcuts. Node.js is included. |
+| Local MCP | [GitHub package 0.2.27](https://github.com/joinwell52-AI/AQR-D/releases/download/v0.2.27/aqr-mcp-0.2.27.tgz) · [npm 0.2.27](https://www.npmjs.com/package/aqr-mcp) | Connect a client that supports local stdio MCP and control AQR from chat. |
 
-The current **Windows x64 preview is 0.2.24**. The default installation folder is `%LOCALAPPDATA%\Programs\AQR\0.2.24`. It includes a bilingual desktop guide in `README.md`. To uninstall, find **Auto QR Assistant (AQR)** in Windows Settings under **Apps** or in Control Panel under **Programs and Features**. The release page lists the unsigned installer’s SHA-256 checksum. [Installer release page](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.24)
+The current **Windows x64 preview is 0.2.27**. The default installation folder is `%LOCALAPPDATA%\Programs\AQR\0.2.27`. It includes a bilingual desktop guide in `README.md`. To uninstall, find **Auto QR Assistant (AQR)** in Windows Settings under **Apps** or in Control Panel under **Programs and Features**. The release page lists the unsigned installer’s SHA-256 checksum. [Installer release page](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.27)
 
 ### Where to find AQR
 
-- **Official downloads** — Find the Windows installer and local MCP package in [AQR-D v0.2.24 Releases](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.24).
+- **Official downloads** — Find the Windows installer and local MCP package in [AQR-D v0.2.27 Releases](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.27).
 - **npm and official registry** — [aqr-mcp on npm](https://www.npmjs.com/package/aqr-mcp) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joinwell52-AI%2Faqr/versions/latest).
 - **Chinese-language MCP directories** — [AgentHub](https://myagenthub.cn/p/io.github.joinwell52-AI/aqr) · [JinDaGe](https://www.jindage.com/mcp/auto-qr-assistant-aqr).
 - **Other MCP directories** — [mcp.tc](https://mcp.tc/i/auto-qr-assistant-aqr) · [AllMCPs](https://allmcps.com/mcp/auto-qr-assistant-aqr) · [Serverdex](https://serverdex.io/server/io-github-joinwell52-ai-aqr) · [MCPServers.org](https://mcpservers.org/servers/joinwell52-ai/aqr-d) · [MCP Server Hub](https://mcpserver.dev/s/aqr-auto-qr-assistant_mxr0mmq) · [LobeHub](https://lobehub.com/mcp/joinwell52-ai-aqr-d).
-- **GitHub community listings** — [TensorBlock MCP Index entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md) · [Listing PR #7183 (merged)](https://github.com/TensorBlock/awesome-mcp-servers/pull/7183) · [v0.2.24 update PR #8666](https://github.com/TensorBlock/awesome-mcp-servers/pull/8666).
+- **GitHub community listings** — [TensorBlock MCP Index entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md) · [Listing PR #7183 (merged)](https://github.com/TensorBlock/awesome-mcp-servers/pull/7183) · [v0.2.24 update PR #8666 (merged)](https://github.com/TensorBlock/awesome-mcp-servers/pull/8666).
 - **Directory correction** — An AQR report helped AllMCPs fix a bug that treated local MCP listings as remote endpoints. [AllMCPs PR #203 (merged)](https://github.com/Jackalope-Dev/all-mcps/pull/203)
 
 Directories may show setup instructions for older releases. AQR MCP runs locally over stdio on Windows x64.
@@ -187,7 +195,7 @@ Select **Feedback** in the upper-right corner to open the form in your browser. 
 
 | Mirroring mode | Requirements |
 | --- | --- |
-| WDA compatibility | AQR requires iOS 17.4.1 or later and a correctly signed WDA installation. v0.2.24 improves swipe response and screen refresh. |
+| WDA compatibility | AQR requires iOS 17.4.1 or later and a correctly signed WDA installation. |
 | Native mirroring | AQR offers this option on iOS 27 or later. Use the wizard to prepare the native components. Availability depends on the device check. |
 
 iPhone supports USB mirroring and control. PC Mode QR sign-in currently requires a compatible Android device. iPad support has yet to be added.
@@ -199,7 +207,7 @@ The official MCP Registry lists `io.github.joinwell52-AI/aqr` and links it to th
 MCP requires Windows x64 and Node.js 24 or later with npm. Install from npm in PowerShell and check the version. The GitHub archive above can also be installed from its download directory.
 
 ```powershell
-npm install --global aqr-mcp@0.2.24
+npm install --global aqr-mcp@0.2.27
 aqr-mcp --version
 ```
 
@@ -211,7 +219,7 @@ To report a problem or suggest an improvement, ask “How do I send feedback abo
 
 You can also install AQR from this repository's plugin marketplace. It requires Windows x64 and Node.js 24 or later with npm.
 
-Before the first run, run `npx.cmd --yes aqr-mcp@0.2.24 --version` in PowerShell and wait for `0.2.24` before starting the host. The MCP server also downloads the USB tools on its first launch. If the host times out, open the installed AQR Windows desktop app once to complete setup, then restart the host.
+Before the first run, run `npx.cmd --yes aqr-mcp@0.2.27 --version` in PowerShell and wait for `0.2.27` before starting the host. The MCP server also downloads the USB tools on its first launch. If the host times out, run aqr-mcp --desktop from the same npm package to complete setup and restart the host.
 
 | Host | Add the marketplace | Install AQR |
 | --- | --- | --- |
@@ -229,8 +237,11 @@ Use one installation method per host to avoid loading duplicate AQR tools.
 | `android_qr_start` | Create a task or run individual actions such as opening an app, clicking, feeding a code, or saving a verified plan. |
 | `android_qr_login` | Capture a code, scan it, confirm the sign-in, and verify the PC result for configured flows. WeChat for Windows needs a configured signed-in control. |
 | `android_qr_status` | Get a current window screenshot, progress, or a sign-in receipt. |
-| `android_qr_query_violations` | In v0.2.24, read the company options or the pending violations list for a selected company in the 12123 app. |
-| `ios_phone` | Available in v0.2.24 after WDA setup. Open iPhone apps over USB, read controls, take screenshots, tap, swipe, and type. |
+| `android_qr_query_violations` | Read the company options or the pending violations list for a selected company in the 12123 app. |
+| `ios_phone` | Available after WDA setup. Open iPhone apps over USB, read controls, take screenshots, tap, swipe, and type. |
+| `harmony_phone` | Connect a native HarmonyOS phone via Windows HDC. Open apps, read controls, capture the screen, tap, and swipe. |
+
+In chat, try “Use AQR to open Settings on my HarmonyOS phone.” Install or reuse HDC on Windows and authorize USB debugging on the phone. AQR can find standalone `hdc.exe` and `libusb_shared.dll`. The desktop settings also include a HarmonyOS HDC setup guide. [Huawei HDC guide](https://developer.huawei.com/consumer/en/doc/harmonyos-guides/hdc/)
 
 Try “Open the Auto QR Assistant main window,” “Open WeChat on my phone with AQR,” or “Use AQR to sign in to WeChat for Windows and tell me when the chat list appears.” For initial setup, provide the Windows WeChat EXE path so the host can run the steps through `android_qr_start`. Once the signed-in control has been configured, use `android_qr_login`. The main desktop window can stay closed during a chat-driven task. [WeChat MCP example](https://www.npmjs.com/package/aqr-mcp)
 
@@ -240,7 +251,7 @@ MCP checks npm for updates in the background and cross-checks the archive agains
 
 | Feature | Android | Native HarmonyOS |
 | --- | --- | --- |
-| Mirroring and control | Uses ADB and authorized USB debugging. Open apps, mirror the main screen with mouse and keyboard control, or open compatible apps in separate windows. Main-screen mirroring was tested on Android 10. | Install HDC on the PC and authorize USB debugging. The desktop app can launch apps and preview the main screen with click and swipe control. |
+| Mirroring and control | Uses ADB and authorized USB debugging. Open apps, mirror the main screen with mouse and keyboard control, or open compatible apps in separate windows. Main-screen mirroring was tested on Android 10. | Requires Windows HDC and authorized USB debugging. The desktop app previews the main screen and accepts taps and swipes. MCP can directly open apps, read controls, and capture screenshots. |
 | Computer camera for QR scanning | Requires Android 16 or later, a working system virtual camera, and an existing system app streaming association. | Currently unavailable. |
 
 - If AQR cannot find your phone, check **File transfer** and the USB debugging authorization for Android or compatible HarmonyOS devices. On iPhone, check the USB cable and **Trust This Computer**, then refresh devices in AQR.
