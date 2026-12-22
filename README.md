@@ -4,6 +4,12 @@
 
 Windows 桌面版可通过 USB 操作安卓、兼容鸿蒙和 iPhone。电脑相机扫码登录适用于兼容的安卓手机。
 
+<p align="center">
+  <a href="https://joinwell52-ai.github.io/AQR-D/film.html#demo"><img src="assets/aqr-film.jpg" width="560" alt="自动扫码助手《又要扫码？》 (0:20)"></a><br>
+  <strong><a href="https://joinwell52-ai.github.io/AQR-D/film.html#demo">▶ 自动扫码助手《又要扫码？》 · 0:20</a></strong><br>
+  <small>普通话对白 · 中英双语字幕 · 模拟登录场景</small>
+</p>
+
 **0.2.28 新增鸿蒙 HDC 安装引导。** 从华为下载 Windows 命令行工具 ZIP 后，AQR 可以直接导入所需文件。 `harmony_phone` 可以通过 HDC 在聊天里打开 App、读取控件、截图、点击和滑动。已在 Mate 60 Pro 实测。仅使用 MCP 时，无需安装 Windows EXE，也无需在手机安装 AQR。
 
 [![Windows x64 下载](https://img.shields.io/badge/Windows-x64-086d69?labelColor=18353a)](https://github.com/joinwell52-AI/AQR-D/releases/tag/v0.2.28)
@@ -152,6 +158,12 @@ MCP 在后台检查 npm，并核对官方 GitHub 发布包的摘要。通过自�
 ## English
 
 Use Android, compatible HarmonyOS devices, and iPhone apps on Windows over USB. PC Mode sends a desktop sign-in QR image to an app on a compatible Android device for scanning.
+
+<p align="center">
+  <a href="https://joinwell52-ai.github.io/AQR-D/en/film.html#demo"><img src="assets/aqr-film.jpg" width="560" alt="Auto QR Assistant — Scan Again? (0:20)"></a><br>
+  <strong><a href="https://joinwell52-ai.github.io/AQR-D/en/film.html#demo">▶ Auto QR Assistant · Scan Again? · 0:20</a></strong><br>
+  <small>Mandarin dialogue · Chinese and English subtitles · Simulated sign-in</small>
+</p>
 
 **0.2.28 adds guided HarmonyOS HDC setup.** AQR imports the files it needs from Huawei’s Windows Command Line Tools ZIP. `harmony_phone` opens apps, reads controls, captures screenshots, taps, and swipes over HDC. Tested on the Mate 60 Pro. MCP-only users can use it without the Windows EXE or a phone app.
 

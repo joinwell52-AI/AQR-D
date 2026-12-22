@@ -1,0 +1,4 @@
+main { max-width: 54rem; }
+nav { display: flex; justify-content: space-between; margin-bottom: 2rem; }
+button { margin: 1rem 1rem 0 0; border: none; border-radius: .55rem; background: #a8f0d9; color: #0c2728; padding: .75rem 1.2rem; font: inherit; font-weight: 700; cursor: pointer; }
+small { display: inline-block; margin-top: 1rem; color: #cae6df; }
